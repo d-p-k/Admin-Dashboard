@@ -1,12 +1,29 @@
-# React + Vite
+# 📊 Admin Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Admin Dashboard application built with a focus on performance, scalability and clean UI.
 
-Currently, two official plugins are available:
+## 📸 Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Overview](./public/screenshots/screenshot1.png)
 
-## Expanding the ESLint configuration
+![Sales](./public/screenshots/screenshot2.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Overview
+
+This admin dashboard provides a structured interface for managing data, visualizing insights and handling application workflows efficiently.
+
+## 🔥 Key Features
+
+- 📊 Real-time Analytics – Interactive charts and data insights via Recharts.
+- 🎭 Smooth Motion – Fluid UI transitions powered by Framer Motion 12.
+- ⚡ Vite-Powered Speed – Instant HMR and lightning-fast builds with Vite 7.
+- 🎨 Tailwind v4 Design – Modern, high-performance styling and layout.
+- 📱 Fully Responsive – Optimized for seamless use on any device size.
+- 🗺️ Modern Routing – Fast, client-side navigation using React Router 7.
+
+## 🏗️ Tech Stack
+
+- Frontend: React
+- Styling: Tailwind CSS
+- Build Tool: Vite
+- Libraries: Framer Motion, Recharts, Lucide React
