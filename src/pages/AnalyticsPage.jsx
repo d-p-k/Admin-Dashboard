@@ -8,7 +8,7 @@ import { ChannelPerformance } from "../components/analytics/ChannelPerformance";
 import { ProductPerformance } from "../components/analytics/ProductPerformance";
 import { UserRetention } from "../components/analytics/UserRetention";
 import { CustomerSegmentation } from "../components/analytics/CustomerSegmentation";
-import { AIPoweredInsights } from "../components/analytics/AiPoweredInsights";
+import { AIPoweredInsights } from "../components/analytics/AIPoweredInsights";
 
 export const AnalyticsPage = () => {
   return (
